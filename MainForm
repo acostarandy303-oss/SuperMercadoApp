@@ -173,7 +173,7 @@
             // 
             label3.Location = new Point(275, 163);
             label3.Name = "label3";
-            label3.Size = new Size(177, 107);
+            label3.Size = new Size(187, 107);
             label3.TabIndex = 12;
             label3.Text = "Productos Activo";
             // 
