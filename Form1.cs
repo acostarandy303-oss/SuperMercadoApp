@@ -27,6 +27,11 @@ namespace SuperMercadoApp
 
         }
 
+        private void InitializeComponent()
+        {
+
+        }
+
         private void Fecha_Click(object sender, EventArgs e)
         {
 
